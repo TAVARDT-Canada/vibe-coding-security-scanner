@@ -197,4 +197,4 @@ Defensive architecture and cybersecurity controls aligned with PIPEDA, Bill C-27
 
 ***
 
-© 2026 TAVARDT. All rights reserved.
+© 2027 TAVARDT. All rights reserved.
